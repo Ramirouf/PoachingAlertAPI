@@ -205,3 +205,40 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Local IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Docker / runtime data
+mongo_data/
+mosquitto_data/
+mosquitto_log/
+data/
+tmp/
+
+# Mosquitto local generated auth/config artifacts
+mosquitto/config/passwd
+
+# Test / local artifacts
+.coverage
+.pytest_cache/
+AGENTS.md
